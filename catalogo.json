@@ -25,5 +25,24 @@
     "Legendados": "legendados.json",
     "Dramas Curtos": "dramas-curtos.json",
     "Cinema": "cinema.json"
+  },
+  "Séries": {
+    "Lançamentos": "series-lancamentos.json",
+    "Ação": "series-acao.json",
+    "Animação": "series-animacao.json",
+    "Comédia": "series-comedia.json",
+    "Crime": "series-crime.json",
+    "Drama": "series-drama.json",
+    "Fantasia": "series-fantasia.json",
+    "Ficção": "series-ficcao.json",
+    "Infantis": "series-infantis.json",
+    "Nacionais": "series-nacionais.json",
+    "Romance": "series-romance.json",
+    "Suspense": "series-suspense.json",
+    "Terror": "series-terror.json",
+    "Legendados": "series-legendados.json"
+  },
+  "TV": {
+    "TV Aberta": "tv-aberta.json"
   }
 }
