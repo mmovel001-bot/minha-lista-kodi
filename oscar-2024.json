@@ -1,1 +1,43 @@
-[]
+{
+  "categoria": "Oscar 2024",
+  "tipo": "filme",
+  "total": 6,
+  "itens": [
+    {
+      "titulo": "20 Dias em Mauripol [L]",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40503.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wT1tSNQlSCEe0tuvWtxIOuDTHTa.jpg",
+      "sinopse": ""
+    },
+    {
+      "titulo": "A Última Loja de Consertos [L]",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40507.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzNuDQvgCEUEDTeH2x65ixHNIRk.jpg",
+      "sinopse": ""
+    },
+    {
+      "titulo": "Anatomia de uma Queda [L]",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40508.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/woXYl0DJTx6TsfYWPkSfNHTsoOx.jpg",
+      "sinopse": ""
+    },
+    {
+      "titulo": "Os Rejeitados [L]",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40513.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iCQJpODGR1i1st71xgMiS7w1ujp.jpg",
+      "sinopse": ""
+    },
+    {
+      "titulo": "Pobres Criaturas",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40518.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iOdcXYSVzBgmBJzNIlIMOZ6fz0F.jpg",
+      "sinopse": ""
+    },
+    {
+      "titulo": "Zona de Interesse [L]",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40523.mp4",
+      "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iQoyDhBjHwo1HTR0DuTzR8o1CqI.jpg",
+      "sinopse": ""
+    }
+  ]
+}
