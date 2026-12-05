@@ -1,0 +1,18 @@
+{
+  "Filmes": [
+    {
+      "titulo": "Meu Filme Exemplo",
+      "url": "https://link-direto-do-seu-video.mp4",
+      "capa": "https://link-da-imagem-da-capa.jpg",
+      "sinopse": "Descrição opcional do filme."
+    }
+  ],
+  "TV ao Vivo": [
+    {
+      "titulo": "Canal Aberto Exemplo",
+      "url": "https://link-da-transmissao-oficial.m3u8",
+      "capa": "https://link-do-logo-do-canal.png",
+      "sinopse": "Transmissão ao vivo."
+    }
+  ]
+}
