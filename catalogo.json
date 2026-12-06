@@ -26,7 +26,33 @@
     "Dramas Curtos": "dramas-curtos.json",
     "Cinema": "cinema.json"
   },
-  "Séries": {},
+  "Séries": {
+    "AMC PLUS": "amc-plus.json",
+    "AMAZON PRIME VIDEO": "amazon-prime-video.json",
+    "APPLE TV PLUS": "apple-tv-plus.json",
+    "BRASIL PARALELO": "brasil-paralelo.json",
+    "CLARO VIDEO": "claro-video.json",
+    "CRUNCHYROLL": "crunchyroll.json",
+    "DIRECTV": "directv.json",
+    "DISCOVERY PLUS": "discovery-plus.json",
+    "DISNEY PLUS": "disney-plus.json",
+    "DORAMA": "dorama.json",
+    "FUNIMATION NOW": "funimation-now.json",
+    "GLOBOPLAY": "globoplay.json",
+    "LIONSGATE": "lionsgate.json",
+    "MAX": "max.json",
+    "NETFLIX": "netflix.json",
+    "NOVELAS": "novelas.json",
+    "OUTRAS PRODUTORAS": "outras-produtoras.json",
+    "PARAMOUNT": "paramount.json",
+    "PLUTOTV": "plutotv.json",
+    "SBT": "sbt.json",
+    "STAR PLUS": "star-plus.json",
+    "TURCAS": "turcas.json",
+    "MEXICANAS": "mexicanas.json",
+    "PORTUGUESAS": "portuguesas.json",
+    "INDIANAS": "indianas.json"
+  },
   "TV": {
     "TV Aberta": "tv-aberta.json"
   }
