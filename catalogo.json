@@ -53,7 +53,30 @@
     "PORTUGUESAS": "portuguesas.json",
     "INDIANAS": "indianas.json"
   },
-  "TV": {
-    "TV Aberta": "tv-aberta.json"
+  "Canais": {
+    "ABERTOS": "abertos.json",
+    "BAND": "band.json",
+    "CINE SKY": "cine-sky.json",
+    "DISCOVERY": "discovery.json",
+    "DOCUMENTÁRIOS": "documentarios.json",
+    "ESPN": "espn.json",
+    "ESPORTES": "esportes.json",
+    "FILMES E SÉRIES": "filmes-e-series.json",
+    "HBO": "hbo.json",
+    "INFANTIS": "infantis.json",
+    "MÚSICA": "musica.json",
+    "NOTÍCIAS": "noticias.json",
+    "NOVELAS GLOBOPLAY": "novelas-globoplay.json",
+    "PARAMOUNT + LIBERTADORES": "paramount-libertadores.json",
+    "PPV / ESPORTES": "ppv-esportes.json",
+    "PREMIERE": "premiere.json",
+    "PRIME VIDEO": "prime-video.json",
+    "RECORD": "record.json",
+    "REDETV": "redetv.json",
+    "RELIGIOSOS": "religiosos.json",
+    "SBT": "sbt.json",
+    "SPORTV": "sportv.json",
+    "TELECINE": "telecine.json",
+    "VARIEDADES": "variedades.json"
   }
 }
