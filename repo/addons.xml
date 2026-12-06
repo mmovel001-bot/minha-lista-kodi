@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.meukodi" name="Meu Kodi Personalizado" version="1.6.0" provider-name="Voce">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="pt_BR">Minha central de filmes e TV</summary>
+    <description lang="pt_BR">Add-on pessoal com lista atualizada pela nuvem, favoritos e continuar assistindo.</description>
+    <summary lang="en_GB">My movies and TV hub</summary>
+    <description lang="en_GB">Personal add-on with a cloud-updated list, favourites and resume.</description>
+    <news>1.6.0: favoritos, continuar assistindo, ordem alfabetica e atualizacao automatica.</news>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="repository.meukodi" name="Repositorio Meu Kodi" version="1.0.0" provider-name="Voce">
+  <extension point="xbmc.addon.repository" name="Repositorio Meu Kodi">
+    <dir>
+      <info compressed="false">https://mmovel001-bot.github.io/minha-lista-kodi/repo/addons.xml</info>
+      <checksum>https://mmovel001-bot.github.io/minha-lista-kodi/repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://mmovel001-bot.github.io/minha-lista-kodi/repo/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="pt_BR">Atualizacoes automaticas do Meu Kodi Personalizado</summary>
+    <description lang="pt_BR">Instale este repositorio uma vez para receber as novas versoes do add-on automaticamente.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+</addons>
