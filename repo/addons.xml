@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.meukodi" name="Meu Kodi Personalizado" version="1.7.0" provider-name="Voce">
+<addon id="plugin.video.meukodi" name="Meu Kodi Personalizado" version="1.8.0" provider-name="Voce">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -13,7 +13,7 @@
     <description lang="pt_BR">Add-on pessoal com lista atualizada pela nuvem, favoritos e continuar assistindo.</description>
     <summary lang="en_GB">My movies and TV hub</summary>
     <description lang="en_GB">Personal add-on with a cloud-updated list, favourites and resume.</description>
-    <news>1.7.0: interface nova estilo streaming (abas, destaque, fileiras e painel de detalhes).</news>
+    <news>1.8.0: perfis, marcar como assistido, proximo episodio automatico, capas e sinopses do TMDB e trailers.</news>
     <platform>all</platform>
     <assets>
       <icon>resources/icon.png</icon>
