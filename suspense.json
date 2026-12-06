@@ -4895,5 +4895,5 @@
           "ano": 2026,
           "genero": "Mistério"
         }
-      ]   ← o array só deve ser fechado AQUI no final, ou se houver o fechamento do objeto principal, colocar "}" e depois "]"
+      ] 
 
